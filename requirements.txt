@@ -1,0 +1,6 @@
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.8.0
+rdkit==2026.3.3
+chembl_structure_pipeline==1.2.4
+pyarrow==24.0.0
